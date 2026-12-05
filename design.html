@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Design Your Sign | Business by LED – Neon LED Signs</title><link rel="icon" href="assets/logo.jpg"><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="announcement">CUSTOM LED NEON SIGNS <span>•</span> MADE JUST FOR YOU</div>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><img src="assets/logo.jpg" alt="LED Lighting logo"></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="main-nav"><a href="index.html">Home</a><a class="active" href="design.html">Design Your Sign</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="faq.html">FAQs</a><a href="contact.html">Contact</a></nav><a class="btn btn-red nav-cta" href="contact.html">Get a Quote <span>↗</span></a></div></header>
+<main>
+<section class="page-hero container"><p class="eyebrow">YOUR IDEA STARTS HERE</p><h1>Design your <span class="red-text">sign.</span></h1><p>Try a message, choose a colour and preview your concept. Then send it to us for a quote.</p></section>
+<section class="container designer-layout section">
+  <div class="designer-panel">
+    <h2>Build your concept</h2>
+    <label for="sign-text">Your sign text</label><input id="sign-text" maxlength="32" value="YOUR TEXT" placeholder="Type your text">
+    <label for="sign-font">Font style</label><select id="sign-font"><option value="Arial, sans-serif">Modern</option><option value="Georgia, serif">Classic</option><option value="cursive">Script</option><option value="Impact, sans-serif">Bold</option></select>
+    <label>LED colour</label><div class="swatches"><button class="swatch selected" data-colour="#ffffff" style="--swatch:#ffffff" aria-label="White"></button><button class="swatch" data-colour="#f04443" style="--swatch:#f04443" aria-label="Red"></button><button class="swatch" data-colour="#3fa9f5" style="--swatch:#3fa9f5" aria-label="Blue"></button><button class="swatch" data-colour="#ff72c6" style="--swatch:#ff72c6" aria-label="Pink"></button><button class="swatch" data-colour="#ffd45c" style="--swatch:#ffd45c" aria-label="Warm yellow"></button><button class="swatch" data-colour="#75f0a5" style="--swatch:#75f0a5" aria-label="Green"></button></div>
+    <label for="sign-size">Approximate width</label><select id="sign-size"><option>Small (up to 50 cm)</option><option selected>Medium (50–100 cm)</option><option>Large (100–150 cm)</option><option>Extra large (150 cm+)</option></select>
+    <label for="sign-notes">Extra details (optional)</label><textarea id="sign-notes" rows="3" placeholder="Tell us about your idea..."></textarea>
+    <a id="send-design" class="btn btn-red btn-full" href="contact.html">Request a quote for this design →</a>
+    <p class="form-note">This is a visual concept preview, not a final production proof or price.</p>
+  </div>
+  <div class="preview-column"><div class="preview-top"><span>LIVE PREVIEW</span><span class="live-pill"><i></i> CONCEPT</span></div><div class="sign-preview" id="sign-preview"><span id="preview-text">YOUR TEXT</span></div><p class="preview-hint">Your design will update as you make changes.</p></div>
+</section>
+</main>
+<footer class="site-footer"><div class="container footer-bottom"><span>© <span data-year></span> Business by LED – Neon LED Signs. All rights reserved.</span><span><a href="privacy.html">Privacy</a> · <a href="contact.html">Contact</a></span></div></footer>
+<script src="js/script.js"></script></body></html>
