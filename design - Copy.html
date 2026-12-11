@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Create your custom LED neon sign with our online sign designer.">
+<title>Design Your Sign | Business by LED – Neon LED Signs</title>
+<link rel="icon" href="assets/logo.jpg">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/builder.css">
+</head>
+<body class="builder-page">
+<div class="announcement">CUSTOM LED NEON SIGNS <span>•</span> MADE AROUND YOUR IDEA</div>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><img src="assets/logo.jpg" alt="Business by LED logo"></a>
+<button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+<nav class="main-nav"><a href="index.html">Home</a><a class="active" href="design.html">Design Your Sign</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<a class="btn btn-red nav-cta" href="contact.html">Book Your Order ↗</a>
+</div></header>
+
+<main class="container builder-main">
+  <div class="builder-intro">
+    <p class="eyebrow">ONLINE NEON SIGN DESIGNER</p>
+    <h1>Make it yours. <span class="red">Make it glow.</span></h1>
+    <p>Enter your wording, choose your style and explore your custom LED neon sign. Your price below is a sample estimate until the business confirms its supplier rates.</p>
+  </div>
+
+  <div class="builder-layout">
+    <section class="builder-controls" aria-label="Sign design controls">
+      <div class="control-card">
+        <div class="control-heading"><span>01</span><div><h2>Your wording</h2><p>Type the text for your sign.</p></div></div>
+        <label for="signText">Sign text</label>
+        <input id="signText" type="text" maxlength="24" value="YOUR NAME" placeholder="Type your sign text">
+        <div class="field-note"><span id="charCount">9</span>/24 characters</div>
+      </div>
+
+      <div class="control-card">
+        <div class="control-heading"><span>02</span><div><h2>Choose your font</h2><p>Explore different lettering styles.</p></div></div>
+        <label for="fontChoice">Font style</label>
+        <select id="fontChoice">
+          <option value="Barcelona">Barcelona</option><option value="Wild Script">Wild Script</option>
+          <option value="Alexa">Alexa</option><option value="Austin">Austin</option>
+          <option value="Avante">Avante</option><option value="Bayview">Bayview</option>
+          <option value="Beachfront">Beachfront</option><option value="Chelsea">Chelsea</option>
+          <option value="Classic">Classic</option><option value="Monaco">Monaco</option>
+          <option value="Northshore">Northshore</option><option value="Rocket">Rocket</option>
+          <option value="Vintage">Vintage</option>
+        </select>
+        <div class="font-sample" id="fontSample">YOUR NAME</div>
+        <p class="field-note">Font names are style choices; the web previews use close available web-font matches.</p>
+      </div>
+
+      <div class="control-card">
+        <div class="control-heading"><span>03</span><div><h2>Choose neon colour</h2><p>Pick a colour for your sign.</p></div></div>
+        <div class="colour-grid" id="colourGrid">
+          <button class="colour-option selected" data-colour="White" data-hex="#ffffff"><i style="--swatch:#ffffff"></i><span>White</span></button>
+          <button class="colour-option" data-colour="Warm White" data-hex="#ffe6bd"><i style="--swatch:#ffe6bd"></i><span>Warm White</span></button>
+          <button class="colour-option" data-colour="Pink" data-hex="#ff72c6"><i style="--swatch:#ff72c6"></i><span>Pink</span></button>
+          <button class="colour-option" data-colour="Red" data-hex="#f04443"><i style="--swatch:#f04443"></i><span>Red</span></button>
+          <button class="colour-option" data-colour="Orange" data-hex="#ff8b35"><i style="--swatch:#ff8b35"></i><span>Orange</span></button>
+          <button class="colour-option" data-colour="Lemon Yellow" data-hex="#eaff48"><i style="--swatch:#eaff48"></i><span>Lemon Yellow</span></button>
+          <button class="colour-option" data-colour="Golden Yellow" data-hex="#e8b82f"><i style="--swatch:#e8b82f"></i><span>Golden Yellow</span></button>
+          <button class="colour-option" data-colour="Green" data-hex="#42d77d"><i style="--swatch:#42d77d"></i><span>Green</span></button>
+          <button class="colour-option" data-colour="Ice Blue" data-hex="#83eaff"><i style="--swatch:#83eaff"></i><span>Ice Blue</span></button>
+          <button class="colour-option" data-colour="Blue" data-hex="#347cff"><i style="--swatch:#347cff"></i><span>Blue</span></button>
+          <button class="colour-option" data-colour="Purple" data-hex="#a56aff"><i style="--swatch:#a56aff"></i><span>Purple</span></button>
+          <button class="colour-option" data-colour="RGB" data-hex="rgb"><i class="rgb-swatch"></i><span>RGB</span></button>
+        </div>
+        <p class="field-note">RGB carries a sample 15% surcharge in the demo calculator. Confirm this with the supplier.</p>
+      </div>
+
+      <div class="control-card">
+        <div class="control-heading"><span>04</span><div><h2>Individual letter colours</h2><p>Select a letter below to give it a different colour.</p></div></div>
+        <div id="letterEditor" class="letter-editor" aria-label="Individual letter colour controls"></div>
+        <label for="letterColour">Colour for selected letter</label>
+        <select id="letterColour">
+          <option value="#ffffff">White</option><option value="#ffe6bd">Warm White</option><option value="#ff72c6">Pink</option>
+          <option value="#f04443">Red</option><option value="#ff8b35">Orange</option><option value="#eaff48">Lemon Yellow</option>
+          <option value="#e8b82f">Golden Yellow</option><option value="#42d77d">Green</option><option value="#83eaff">Ice Blue</option>
+          <option value="#347cff">Blue</option><option value="#a56aff">Purple</option>
+        </select>
+        <p class="field-note">Per-letter colours are visual customisation. Any extra manufacturing charge must be confirmed.</p>
+      </div>
+
+      <div class="control-card">
+        <div class="control-heading"><span>05</span><div><h2>Size & backing</h2><p>Choose an approximate sign size.</p></div></div>
+        <div class="range-heading"><label for="widthRange">Sign width</label><strong><span id="widthValue">24</span> inches</strong></div>
+        <input id="widthRange" type="range" min="12" max="72" value="24" step="1">
+        <div class="range-labels"><span>12 in</span><span>72 in</span></div>
+        <label for="backingChoice">Backing material</label>
+        <select id="backingChoice"><option value="clear">Clear acrylic (sample)</option><option value="cut">Cut-to-shape acrylic (sample)</option><option value="none">No backing / ask us</option></select>
+      </div>
+
+      <div class="control-card">
+        <div class="control-heading"><span>06</span><div><h2>Preview background</h2><p>See how your sign might look in a space.</p></div></div>
+        <div class="background-options">
+          <button class="bg-option selected" data-bg="dark">Dark wall</button>
+          <button class="bg-option" data-bg="brick">Brick</button>
+          <button class="bg-option" data-bg="green">Green wall</button>
+          <button class="bg-option" data-bg="light">Light wall</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="builder-result">
+      <div class="preview-card">
+        <div class="preview-top"><span>LIVE SIGN PREVIEW</span><span class="live-dot">● LIVE</span></div>
+        <div class="sign-stage" id="signStage"><div id="signPreview" class="sign-preview">YOUR NAME</div></div>
+        <p class="preview-hint">Preview is an illustration. Final appearance may vary by production materials and installation.</p>
+      </div>
+      <div class="summary-card">
+        <p class="eyebrow">YOUR DESIGN SUMMARY</p>
+        <h2>Your sign details</h2>
+        <dl>
+          <div><dt>Your text</dt><dd id="sumText">YOUR NAME</dd></div>
+          <div><dt>Font</dt><dd id="sumFont">Barcelona</dd></div>
+          <div><dt>Main colour</dt><dd id="sumColour">White</dd></div>
+          <div><dt>Width</dt><dd><span id="sumWidth">24</span> inches</dd></div>
+          <div><dt>Backing</dt><dd id="sumBacking">Clear acrylic</dd></div>
+          <div><dt>Characters</dt><dd id="sumChars">9</dd></div>
+        </dl>
+        <div class="price-box"><span>Sample estimated price</span><strong id="priceValue">—</strong><small id="priceNote">Demo rates only — not a supplier quote.</small></div>
+        <button class="btn btn-red order-button" id="continueOrder">Continue to order ↗</button>
+        <p class="preview-hint">Your design summary will be included in the enquiry message. No payment is taken on this page.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer><div class="container foot">
+<div><img src="assets/logo.jpg" alt="Business by LED logo"><p>Business by LED – Neon LED Signs.<br>Custom lighting ideas made around you.</p></div>
+<div><b>EXPLORE</b><a href="index.html">Home</a><a href="gallery.html">Gallery</a><a href="about.html">About</a></div>
+<div><b>HELP</b><a href="contact.html">Book Your Order</a><a href="faq.html">FAQs</a></div>
+<div><b>START A PROJECT</b><p>Have a sign idea? Tell us about it.</p><a href="contact.html">Request a quote →</a></div>
+</div><div class="container copyright">© <span data-year></span> Business by LED – Neon LED Signs.</div></footer>
+<script src="js/script.js"></script><script src="js/builder.js"></script>
+</body></html>
